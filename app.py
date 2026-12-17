@@ -49,7 +49,7 @@ st.sidebar.button("🎲 Surprise me", on_click=surprise)
 
 # ---- Main page ----
 st.title("🌸 Iris species predictor")
-st.caption("Move the sliders and a random forest served on Databricks predicts the species.")
+st.caption("Move the sliders and a random forest served on Databricks predicts the species. This version is deployed from GitHub.")
 
 try:
     with st.spinner("Asking the model (the first request after idle can take a few seconds)..."):
