@@ -1,1 +1,15 @@
-command: [streamlit, run, app.py]
+command:
+  - streamlit
+  - run
+  - app.py
+env:
+  - name: STREAMLIT_THEME_BASE
+    value: "dark"
+  - name: STREAMLIT_THEME_PRIMARY_COLOR
+    value: "#7c3aed"
+  - name: STREAMLIT_THEME_BACKGROUND_COLOR
+    value: "#0d0e1a"
+  - name: STREAMLIT_THEME_SECONDARY_BACKGROUND_COLOR
+    value: "#151730"
+  - name: STREAMLIT_THEME_TEXT_COLOR
+    value: "#e8e9f5"
